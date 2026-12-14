@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" role="img" aria-labelledby="title desc">
+  <title id="title">TaskFlow</title>
+  <desc id="desc">TaskFlow logo: a violet rounded-square checklist mark and the word TaskFlow.</desc>
+  <defs>
+    <linearGradient id="tf-gradient" x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="tf-check" x1="27" y1="32" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 8)">
+    <rect x="5" y="5" width="88" height="88" rx="25" fill="url(#tf-gradient)"/>
+    <rect x="5.8" y="5.8" width="86.4" height="86.4" rx="24.2" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="1.6"/>
+    <path d="M31 49.5 43.5 62 69 35.5" fill="none" stroke="url(#tf-check)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 22.5h22" stroke="#DDD6FE" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+    <circle cx="75" cy="24" r="4" fill="#C4B5FD"/>
+  </g>
+  <text x="119" y="72" fill="currentColor" font-family="Poppins, Inter, Arial, sans-serif" font-size="49" font-weight="700" letter-spacing="-2.2">TaskFlow</text>
+</svg>

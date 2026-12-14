@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 68" width="265" height="68">
+  <defs>
+    <!-- Gradiente roxo do ícone -->
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#6D4AFF" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    
+    <!-- Brilho sutil superior -->
+    <linearGradient id="innerHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo do Ícone (Quadrado arredondado) -->
+  <rect x="6" y="6" width="56" height="56" rx="14" fill="url(#iconGrad)" />
+  <rect x="6" y="6" width="56" height="56" rx="14" fill="url(#innerHighlight)" />
+
+  <!-- Linha horizontal superior esquerda -->
+  <line x1="19" y1="18" x2="32" y2="18" stroke="#DDD6FE" stroke-width="3.2" stroke-linecap="round" />
+
+  <!-- Ponto superior direito -->
+  <circle cx="48" cy="18.5" r="2.6" fill="#DDD6FE" />
+
+  <!-- Símbolo de Check / Visto -->
+  <path d="M 19.5 36.5 L 27.5 44.5 L 46.5 25.5" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Texto "TaskFlow" em Branco (Fundo 100% transparente) -->
+  <text x="76" y="45" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.6">TaskFlow</text>
+</svg>
