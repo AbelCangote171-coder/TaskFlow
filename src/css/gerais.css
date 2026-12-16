@@ -7,10 +7,11 @@
 
 body{
     height: 100vh;
+    font-family: 'Poppins', sans-serif; 
 }
 
-.tamnh{
-    padding-top: 80px;
+.tam{
+    padding: 70px;
 }
 
 .tamanho{
@@ -18,3 +19,23 @@ body{
     margin-left: 90px;
     font-size: 25px;
 }
+
+.espacamento{
+    padding-top: 50px;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+   height: 55px;
+   padding-left:50px;
+}
+
+input:focus{
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 5px rgba(99, 102, 241, 0.5);
+}
+
